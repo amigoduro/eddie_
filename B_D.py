@@ -7,7 +7,7 @@ else:
         print("Sorry better luck luck next year")
      
 
-weight = int(input("Enter Your Weigth"))
+weight = int(input("Enter Your Weigth"))   
 if weight>=50:
     print("Step 2 Check...")
     print("You can donate the blood")
